@@ -1,70 +1,98 @@
 # SteelAI | Akıllı Kalite Kontrol Sistemi
 
-**Ders:** Veri Madenciliği ve İş Zekâsı — İstanbul Medipol Üniversitesi  
-**Proje:** Demir-Çelik Üretiminde Büyük Dil Modelleri ve İstatistiksel Modellerle Akıllı Kalite Kontrol Sistemi  
-**Sürüm:** 0.7.1 — gerçek veri deney paketi  
-**Tarih:** 17 Aralık 2026  
-**Çalışma türü:** Mevcut grup projesini temel alan bireysel prototip geliştirme taslağı. Ekip katkıları ayrıca doğrulanmalıdır.
+**Üniversite:** İstanbul Medipol Üniversitesi  
+**Ders:** Veri Madenciliği ve İş Zekâsı  
+**Son güncelleme:** 18 Aralık 2026
 
-## Amaç
-UCI Steel Plates Faults veri setindeki sayısal kusur özelliklerinden yedi hata sınıfını tahmin etmek; üç sınıflandırma modelini karşılaştırmak; tahmini ve model güven skorunu LLM ile anlaşılır bir kalite kontrol raporuna dönüştürmek.
+## İnternet demosu
 
-## Dokümantasyon
-- [Proje analizi ve gereksinimler](docs/01-analiz/README.md)
-- [Faz planı ve kabul kriterleri](docs/01-analiz/FAZ_PLANI.md)
-- [Teknik kararlar ve sınav çalışma notu](docs/01-analiz/TEKNIK_KARARLAR.md)
+[SteelAI uygulama demosunu aç](https://azimbekatamyradov.github.io/steelai-demo/)
 
-- [Veri tabanı tasarımı, veri sözlüğü ve çalıştırma](docs/02-veritabani/README.md)
-- [Otomatik test çıktısı](docs/02-veritabani/TEST_SONUCLARI.txt)
+İnternet demosu sentetik veriler içeren salt okunur bir vitrindir. Gerçek veri analizi, model tahmini ve LLM raporlama işlemleri yerel Python uygulamasında gerçekleştirilir.
 
-- [Modelleme ve deney protokolü](docs/03-modelleme/README.md)
-- [Faz 3 otomatik test çıktısı (sentetik veri)](docs/03-modelleme/TEST_SONUCLARI.txt)
+## Projenin amacı
 
-- [Faz 4 — kullanıcı arayüzü, ekranlar ve testler](docs/04-arayuz/README.md)
+Demir-çelik üretimindeki yüzey kusurlarını istatistiksel modeller ve makine öğrenmesiyle sınıflandırmak, sonuçları büyük dil modeli kullanarak kalite kontrol karar desteğine dönüştürmek.
 
-- [Faz 5 — backend, Ollama, güvenlik ve sınav notları](docs/05-backend/README.md)
-- [Faz 5 — 37 otomatik test](docs/05-backend/TEST_SONUCLARI.txt)
+## Sistem mimarisi
 
-- [Faz 6 — sistem doğrulaması, kanıtlar ve Windows çalıştırma](docs/06-dogrulama/README.md)
-- [Faz 6 — test günlüğü](docs/06-dogrulama/TEST_SONUCLARI.txt)
+- Python, NumPy, Pandas ve Scikit-learn
+- SQLite veri tabanı
+- Logistic Regression, Decision Tree ve Random Forest
+- HTML/CSS web arayüzü ve Python backend
+- Ollama ve Qwen 2.5 3B büyük dil modeli
+- GitHub Actions ve GitHub Pages
 
-- [Faz 7 — GitHub, yerel dağıtım ve statik vitrin](docs/07-deployment/README.md)
-- [Faz 7 — otomatik testler](docs/07-deployment/TEST_SONUCLARI.txt)
+## Gerçek veri seti ve deney yöntemi
 
-## Gerçek veri deneyinin güncel kanıtları
-- [Gerçek deney sonuçları ve sınav güncellemesi](docs/09-gercek-veri/README.md)
-- [Model sonuçları](artifacts/run_uci_20261217/summary.json)
-- [Gerçek veri doğrulaması](artifacts/run_uci_20261217/real_verification.json)
-- Eski Faz 1–8 belgeleri tarihsel sentetik deneyleri içerir; gerçek sonuçlar için Faz 09 ekini esas alın.
+- UCI Steel Plates Faults veri seti
+- 1.941 kayıt, 27 özellik, 7 kusur sınıfı
+- 1.552 eğitim ve 389 test kaydı
+- Katmanlı veri bölme ve 5 katlı çapraz doğrulama
+- 34 hiperparametre kombinasyonu
+- Model seçim kriteri: Macro-F1
 
-## Hızlı başlatma (Windows)
+## Gerçek model performansları
 
-**Yeni:** `CALISTIR_GERCEK.bat` hazır eğitimli modelleri ve gerçek veritabanını açar. Yeniden eğitim gerekmez.
+| Model | Test Accuracy | Test Macro-F1 |
+|---|---:|---:|
+| Logistic Regression | %72,75 | %74,18 |
+| Decision Tree | %73,78 | %74,02 |
+| Random Forest | %80,21 | %81,17 |
+
+Random Forest, eğitim çapraz doğrulamasında en yüksek Macro-F1 değerini elde ettiği için seçilmiştir. Ayrılmış test kümesindeki 389 kaydın 312'sini doğru sınıflandırmıştır.
+
+## LLM entegrasyonu
+
+Qwen 2.5 3B modeli Ollama üzerinden yerel olarak çalıştırılmıştır. Türkçe kalite kontrol raporu üretimi başarıyla test edilmiştir.
+
+LLM, istatistiksel modelin tahminini değiştirmez. Olası nedenler ve inceleme önerileri sunar. Düşük güvenli tahminler uzman incelemesi gerektirir.
+
+## Test ve doğrulama
+
+- 44 otomatik test başarılı
+- 28 gerçek veri doğrulama kontrolü başarılı
+- Windows ve Linux CI kontrolleri başarılı
+- SQLite bağlantısının kapanmasıyla ilgili Windows uyumluluk sorunu giderildi
+- UTF-8 karakter kodlama sorunları giderildi
+- GitHub Pages statik demo yayını tamamlandı
+
+[GitHub Actions test geçmişi](https://github.com/Suleyman002/celik-kalite-kontrol-sistemi/actions)
+
+## Teknik dokümantasyon
+
+1. [Analiz ve gereksinimler](docs/01-analiz/README.md)
+2. [Veri tabanı tasarımı](docs/02-veritabani/README.md)
+3. [Modelleme ve deney protokolü](docs/03-modelleme/README.md)
+4. [Kullanıcı arayüzü](docs/04-arayuz/README.md)
+5. [Backend ve LLM](docs/05-backend/README.md)
+6. [Sistem doğrulaması](docs/06-dogrulama/README.md)
+7. [Dağıtım ve yayın](docs/07-deployment/README.md)
+8. [Teknik proje raporu](docs/08-rapor/SteelAI_Teknik_Proje_Raporu.pdf)
+9. [Gerçek UCI deney sonuçları](docs/09-gercek-veri/README.md)
+
+Önceki faz belgeleri tarihsel geliştirme kayıtlarıdır. Gerçek veri sonuçları ve en güncel proje durumu için bu README ve Faz 09 deney sonuçları esas alınmalıdır.
+
+## Yerel çalıştırma
+
+Python 3.12 veya 3.13 ile proje klasöründe:
 
 ```powershell
-CALISTIR_FAZ07.bat
-# Sistem doğrulaması: CALISTIR_FAZ06.bat
-# Statik vitrin: VITRIN_OLUSTUR.bat
-# Gerçek veri eğitimi için ayrıca: CALISTIR_FAZ03.bat
+py -3.12 -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+.venv\Scripts\python.exe -m steelai.fetch_data
+.venv\Scripts\python.exe -m steelai.train data/raw/Faults.NNA
+.venv\Scripts\python.exe -m steelai.ui
 ```
 
-Gerçek veri indirme/aktarma için [data/README.md](data/README.md).
+Uygulama adresi: http://127.0.0.1:8765/
 
-## Durum
-- [x] Faz 1 — analiz ve planlama dokümanları
-- [x] Faz 2a — SQLite şeması, erişim katmanı ve veri alma doğrulayıcısı (13 test geçti)
-- [x] Faz 2b — gerçek UCI verisinin içe aktarılması ve analizi
-- [x] Faz 3a — modelleme kodu ve sentetik entegrasyon testi
-- [x] Faz 3b — gerçek UCI deneyi ve ölçülmüş sonuçlar
-- [x] Faz 4a — yerel salt okunur UI ve SQLite bağlantısı (27 test geçti)
-- [x] Faz 5a — kayıtlı veride yeniden tahmin, LLM API kodu ve rapor saklama (taklit servisle test)
-- [ ] Faz 5b — gerçek Ollama modeliyle uçtan uca doğrulama
-- [x] Faz 6a — 39 otomatik test ve 37 tam akış kontrolü (sentetik + taklit LLM)
-- [ ] Faz 6b — gerçek veri ve Ollama doğrulaması
-- [x] Faz 7a — yerel dağıtım ve statik vitrin hazırlığı (44 otomatik test)
-- [ ] Faz 7b — GitHub hesabına yükleme, uzaktaki CI ve canlı statik yayın
-- [x] Faz 8 — sonuç dokümantasyonu ve bireysel sınav hazırlığı
+LLM rapor üretimi için Ollama kurulumu ve Qwen 2.5 3B modelinin yerel yapılandırılması gerekir.
 
-Bu sürüm analiz, veri tabanı, modelleme kodu ve yerel çalışan web arayüzü içerir. Sentetik demo ayrı bir veri tabanında tutulur ve açıkça etiketlenir. Kullanıcı tarafından sağlanan UCI arşivi ile 1.941 kayıt aktarılmış, üç model eğitilmiş ve ayrılmış test kümesinde Random Forest %80,21 Accuracy ve %81,17 Macro-F1 elde etmiştir. 28 ek gerçek veri kontrolü başarılıdır. Sentetik testler yalnızca teknik doğrulama içindir. LLM bağlantı kodu ve kontrollü yerel işlemler eklendi; gerçek Ollama çalıştırması ve herkese açık canlı yayın henüz yapılmadı. Yeni etiketsiz giriş bu sürümde yoktur. API anahtarları hiçbir zaman depoya eklenmemelidir. Faz 7 statik vitrin, gerçek uygulama değildir; yalnızca sentetik sonuçları gösterir. GitHub Pages için manuel yayın iş akışı hazırdır; yayın henüz yapılmadı.
+## Sınırlılıklar
 
-Veri kaynağı: [UCI Steel Plates Faults](https://archive.ics.uci.edu/dataset/198/steel+plates+faults).
+Sistem akademik bir prototiptir. Gerçek üretim ortamında doğrulanmamıştır. Model güven skorları kesin teşhis olarak yorumlanmamalıdır. Ham veri, eğitimli model dosyaları ve gerçek çalışma veri tabanı GitHub dışında tutulmaktadır.
+
+## Veri kaynağı
+
+[UCI Machine Learning Repository - Steel Plates Faults](https://archive.ics.uci.edu/dataset/198/steel+plates+faults)
