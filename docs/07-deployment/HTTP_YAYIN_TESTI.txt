@@ -1,0 +1,25 @@
+PASS HTTP 200 /SteelAI-Vitrin/architecture-1.html · bytes identical
+PASS HTTP 200 /SteelAI-Vitrin/architecture-2.html · bytes identical
+PASS HTTP 200 /SteelAI-Vitrin/architecture-3.html · bytes identical
+PASS HTTP 200 /SteelAI-Vitrin/data-1.html · bytes identical
+PASS HTTP 200 /SteelAI-Vitrin/data-2.html · bytes identical
+PASS HTTP 200 /SteelAI-Vitrin/data-3.html · bytes identical
+PASS HTTP 200 /SteelAI-Vitrin/index.html · bytes identical
+PASS HTTP 200 /SteelAI-Vitrin/manifest.json · bytes identical
+PASS HTTP 200 /SteelAI-Vitrin/models-1.html · bytes identical
+PASS HTTP 200 /SteelAI-Vitrin/models-2.html · bytes identical
+PASS HTTP 200 /SteelAI-Vitrin/models-3.html · bytes identical
+PASS HTTP 200 /SteelAI-Vitrin/overview-2.html · bytes identical
+PASS HTTP 200 /SteelAI-Vitrin/overview-3.html · bytes identical
+PASS HTTP 200 /SteelAI-Vitrin/predictions-1.csv · bytes identical
+PASS HTTP 200 /SteelAI-Vitrin/predictions-1.html · bytes identical
+PASS HTTP 200 /SteelAI-Vitrin/predictions-2.csv · bytes identical
+PASS HTTP 200 /SteelAI-Vitrin/predictions-2.html · bytes identical
+PASS HTTP 200 /SteelAI-Vitrin/predictions-3.csv · bytes identical
+PASS HTTP 200 /SteelAI-Vitrin/predictions-3.html · bytes identical
+PASS HTTP 200 /SteelAI-Vitrin/reports-1.html · bytes identical
+PASS HTTP 200 /SteelAI-Vitrin/reports-2.html · bytes identical
+PASS HTTP 200 /SteelAI-Vitrin/reports-3.html · bytes identical
+PASS HTTP 200 /SteelAI-Vitrin/style.css · bytes identical
+PASS HTTP 200 /SteelAI-Vitrin/ · index
+Remote GitHub Pages: NOT_RUN

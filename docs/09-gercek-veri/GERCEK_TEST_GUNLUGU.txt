@@ -1,0 +1,126 @@
+127.0.0.1 - - [17/Dec/2026 19:38:03] "GET /?page=overview&run=3 HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 19:38:03] "GET /?page=data&run=3 HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 19:38:03] "GET /?page=models&run=3 HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 19:38:03] "GET /?page=predictions&run=3 HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 19:38:03] "GET /?page=reports&run=3 HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 19:38:03] "GET /?page=architecture&run=3 HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 19:38:03] "GET /export?run=3 HTTP/1.1" 200 -
+[
+  {
+    "check": "SQLite integrity",
+    "status": "PASS"
+  },
+  {
+    "check": "Foreign keys",
+    "status": "PASS"
+  },
+  {
+    "check": "Raw rows",
+    "status": "PASS"
+  },
+  {
+    "check": "Three trained models",
+    "status": "PASS"
+  },
+  {
+    "check": "Holdout predictions",
+    "status": "PASS"
+  },
+  {
+    "check": "Disjoint split",
+    "status": "PASS"
+  },
+  {
+    "check": "34 CV candidates",
+    "status": "PASS"
+  },
+  {
+    "check": "LogisticRegression holdout rows",
+    "status": "PASS"
+  },
+  {
+    "check": "LogisticRegression accuracy",
+    "status": "PASS"
+  },
+  {
+    "check": "LogisticRegression confusion matrix",
+    "status": "PASS"
+  },
+  {
+    "check": "LogisticRegression confidence bounds",
+    "status": "PASS"
+  },
+  {
+    "check": "DecisionTree holdout rows",
+    "status": "PASS"
+  },
+  {
+    "check": "DecisionTree accuracy",
+    "status": "PASS"
+  },
+  {
+    "check": "DecisionTree confusion matrix",
+    "status": "PASS"
+  },
+  {
+    "check": "DecisionTree confidence bounds",
+    "status": "PASS"
+  },
+  {
+    "check": "RandomForest holdout rows",
+    "status": "PASS"
+  },
+  {
+    "check": "RandomForest accuracy",
+    "status": "PASS"
+  },
+  {
+    "check": "RandomForest confusion matrix",
+    "status": "PASS"
+  },
+  {
+    "check": "RandomForest confidence bounds",
+    "status": "PASS"
+  },
+  {
+    "check": "Real model replay",
+    "status": "PASS"
+  },
+  {
+    "check": "Holdout unchanged after replay",
+    "status": "PASS"
+  },
+  {
+    "check": "HTTP overview",
+    "status": "PASS"
+  },
+  {
+    "check": "HTTP data",
+    "status": "PASS"
+  },
+  {
+    "check": "HTTP models",
+    "status": "PASS"
+  },
+  {
+    "check": "HTTP predictions",
+    "status": "PASS"
+  },
+  {
+    "check": "HTTP reports",
+    "status": "PASS"
+  },
+  {
+    "check": "HTTP architecture",
+    "status": "PASS"
+  },
+  {
+    "check": "CSV export",
+    "status": "PASS"
+  },
+  {
+    "check": "Real Ollama report",
+    "status": "NOT_RUN"
+  }
+]
+PASS 28

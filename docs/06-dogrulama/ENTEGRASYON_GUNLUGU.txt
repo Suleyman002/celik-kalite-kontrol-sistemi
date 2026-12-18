@@ -1,0 +1,50 @@
+LogisticRegression CV Macro-F1=0.5287
+DecisionTree CV Macro-F1=0.3308
+RandomForest CV Macro-F1=0.5265
+{'check': 'V01 raw count', 'status': 'PASS', 'detail': '427'}
+{'check': 'V02 split disjoint', 'status': 'PASS', 'detail': ''}
+{'check': 'V03 all labels in both sets', 'status': 'PASS', 'detail': ''}
+{'check': 'V04 split totals', 'status': 'PASS', 'detail': ''}
+{'check': 'V05 five-fold CV', 'status': 'PASS', 'detail': ''}
+{'check': 'V06 CV selection', 'status': 'PASS', 'detail': ''}
+{'check': 'V07 34 grid candidates', 'status': 'PASS', 'detail': ''}
+{'check': 'V08 SQLite integrity', 'status': 'PASS', 'detail': ''}
+{'check': 'V09 foreign keys', 'status': 'PASS', 'detail': ''}
+{'check': 'V10 model runs', 'status': 'PASS', 'detail': ''}
+{'check': 'V11 holdout count', 'status': 'PASS', 'detail': '258'}
+{'check': 'V12 LogisticRegression split manifest', 'status': 'PASS', 'detail': ''}
+{'check': 'V13 LogisticRegression confusion total', 'status': 'PASS', 'detail': ''}
+{'check': 'V14 LogisticRegression accuracy recomputation', 'status': 'PASS', 'detail': ''}
+{'check': 'V15 LogisticRegression confidence bounds', 'status': 'PASS', 'detail': ''}
+{'check': 'V12 DecisionTree split manifest', 'status': 'PASS', 'detail': ''}
+{'check': 'V13 DecisionTree confusion total', 'status': 'PASS', 'detail': ''}
+{'check': 'V14 DecisionTree accuracy recomputation', 'status': 'PASS', 'detail': ''}
+{'check': 'V15 DecisionTree confidence bounds', 'status': 'PASS', 'detail': ''}
+{'check': 'V12 RandomForest split manifest', 'status': 'PASS', 'detail': ''}
+{'check': 'V13 RandomForest confusion total', 'status': 'PASS', 'detail': ''}
+{'check': 'V14 RandomForest accuracy recomputation', 'status': 'PASS', 'detail': ''}
+{'check': 'V15 RandomForest confidence bounds', 'status': 'PASS', 'detail': ''}
+{'check': 'V16 replay consistent', 'status': 'PASS', 'detail': ''}
+{'check': 'V17 holdout and metrics immutable', 'status': 'PASS', 'detail': ''}
+{'check': 'V18 synthetic LLM blocked', 'status': 'PASS', 'detail': ''}
+127.0.0.1 - - [17/Dec/2026 18:46:12] "GET /?page=overview&run=1 HTTP/1.1" 200 -
+{'check': 'V19 HTTP overview', 'status': 'PASS', 'detail': ''}
+127.0.0.1 - - [17/Dec/2026 18:46:12] "GET /?page=data&run=1 HTTP/1.1" 200 -
+{'check': 'V19 HTTP data', 'status': 'PASS', 'detail': ''}
+127.0.0.1 - - [17/Dec/2026 18:46:12] "GET /?page=models&run=1 HTTP/1.1" 200 -
+{'check': 'V19 HTTP models', 'status': 'PASS', 'detail': ''}
+127.0.0.1 - - [17/Dec/2026 18:46:12] "GET /?page=predictions&run=1 HTTP/1.1" 200 -
+{'check': 'V19 HTTP predictions', 'status': 'PASS', 'detail': ''}
+127.0.0.1 - - [17/Dec/2026 18:46:12] "GET /?page=reports&run=1 HTTP/1.1" 200 -
+{'check': 'V19 HTTP reports', 'status': 'PASS', 'detail': ''}
+127.0.0.1 - - [17/Dec/2026 18:46:12] "GET /?page=architecture&run=1 HTTP/1.1" 200 -
+{'check': 'V19 HTTP architecture', 'status': 'PASS', 'detail': ''}
+127.0.0.1 - - [17/Dec/2026 18:46:12] "GET /export?run=1 HTTP/1.1" 200 -
+{'check': 'V20 CSV export', 'status': 'PASS', 'detail': '87'}
+127.0.0.1 - - [17/Dec/2026 18:46:12] "GET /?page=predictions&run=1&prediction=259 HTTP/1.1" 200 -
+{'check': 'V21 minimal LLM input', 'status': 'PASS', 'detail': ''}
+127.0.0.1 - - [17/Dec/2026 18:46:12] "POST /action HTTP/1.1" 303 -
+127.0.0.1 - - [17/Dec/2026 18:46:12] "GET /?page=reports&mode=real&dataset=1&run=1&prediction=259 HTTP/1.1" 200 -
+{'check': 'V22 mock HTTP report roundtrip', 'status': 'PASS', 'detail': ''}
+{'check': 'V23 audit persistence', 'status': 'PASS', 'detail': ''}
+{'check': 'V24 final foreign keys', 'status': 'PASS', 'detail': ''}

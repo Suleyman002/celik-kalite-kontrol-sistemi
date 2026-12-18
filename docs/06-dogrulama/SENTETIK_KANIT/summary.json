@@ -1,0 +1,86 @@
+{
+  "data_kind": "SYNTHETIC_TEST",
+  "dataset_id": 1,
+  "sha256": "37b57cbad2d2b47449d45ea59cce898e72826e5bfbca4190451541e3216fd503",
+  "seed": 42,
+  "cv_folds": 5,
+  "selection_metric": "training cross-validation macro-F1",
+  "selected_model": "LogisticRegression",
+  "baseline_holdout": {
+    "accuracy": 0.19767441860465115,
+    "precision_macro": 0.028239202657807307,
+    "recall_macro": 0.14285714285714285,
+    "f1_macro": 0.047156726768377254
+  },
+  "models": [
+    {
+      "algorithm": "LogisticRegression",
+      "cv_macro_f1": 0.5286772682245064,
+      "cv_std": 0.018601742534619554,
+      "parameters": {
+        "model__C": 0.1,
+        "model__class_weight": "balanced"
+      },
+      "training_seconds": 0.51,
+      "accuracy": 0.5232558139534884,
+      "precision_macro": 0.5313258636788049,
+      "recall_macro": 0.536623740405253,
+      "f1_macro": 0.5227090836334533,
+      "log_loss": 1.021780680988141,
+      "selected": true,
+      "low_confidence_count": 66,
+      "model_file": "LogisticRegression.joblib",
+      "model_run_id": 1
+    },
+    {
+      "algorithm": "DecisionTree",
+      "cv_macro_f1": 0.33084379783910445,
+      "cv_std": 0.048988985429389745,
+      "parameters": {
+        "model__class_weight": null,
+        "model__max_depth": null,
+        "model__min_samples_leaf": 1
+      },
+      "training_seconds": 0.695,
+      "accuracy": 0.3488372093023256,
+      "precision_macro": 0.3294160088277735,
+      "recall_macro": 0.35422532649423416,
+      "f1_macro": 0.33841957835765885,
+      "log_loss": 23.470285927797214,
+      "selected": false,
+      "low_confidence_count": 0,
+      "model_file": "DecisionTree.joblib",
+      "model_run_id": 2
+    },
+    {
+      "algorithm": "RandomForest",
+      "cv_macro_f1": 0.5265392293605224,
+      "cv_std": 0.043975689784815405,
+      "parameters": {
+        "model__class_weight": "balanced",
+        "model__max_depth": 12,
+        "model__max_features": "sqrt",
+        "model__min_samples_leaf": 1
+      },
+      "training_seconds": 23.631,
+      "accuracy": 0.5348837209302325,
+      "precision_macro": 0.5162010608439179,
+      "recall_macro": 0.522156438332909,
+      "f1_macro": 0.5035850948894427,
+      "log_loss": 1.2470734763111853,
+      "selected": false,
+      "low_confidence_count": 83,
+      "model_file": "RandomForest.joblib",
+      "model_run_id": 3
+    }
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "sklearn": "1.8.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "review_threshold": 0.6,
+  "accuracy_target": 0.8,
+  "target_met": false
+}

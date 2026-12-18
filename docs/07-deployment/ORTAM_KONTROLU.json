@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Python",
+    "status": "PASS",
+    "detail": "3.13.5"
+  },
+  {
+    "name": "numpy",
+    "status": "PASS",
+    "detail": "2.3.5; expected 2.3.5"
+  },
+  {
+    "name": "pandas",
+    "status": "PASS",
+    "detail": "2.2.3; expected 2.2.3"
+  },
+  {
+    "name": "scikit-learn",
+    "status": "PASS",
+    "detail": "1.8.0; expected 1.8.0"
+  },
+  {
+    "name": "joblib",
+    "status": "PASS",
+    "detail": "1.5.3; expected 1.5.3"
+  },
+  {
+    "name": "matplotlib",
+    "status": "PASS",
+    "detail": "3.10.8; expected 3.10.8"
+  },
+  {
+    "name": "demo database",
+    "status": "PASS",
+    "detail": "Integrity and foreign keys"
+  },
+  {
+    "name": "operational database",
+    "status": "PASS",
+    "detail": "Integrity and foreign keys"
+  },
+  {
+    "name": "operational model runs",
+    "status": "NOT_RUN",
+    "detail": "0 stored; provenance and experimental quality not established by this check"
+  },
+  {
+    "name": "local port",
+    "status": "PASS",
+    "detail": "8765 available at check time"
+  },
+  {
+    "name": "Ollama",
+    "status": "NOT_RUN",
+    "detail": "No requested probe or no configured model"
+  }
+]

@@ -1,0 +1,18 @@
+test_complete_flow (test_db.DatabaseTests.test_complete_flow) ... ok
+test_confidence_range (test_db.DatabaseTests.test_confidence_range) ... ok
+test_csv_onehot (test_db.DatabaseTests.test_csv_onehot) ... ok
+test_duplicate_import (test_db.DatabaseTests.test_duplicate_import) ... ok
+test_infinity (test_db.DatabaseTests.test_infinity) ... ok
+test_integrity_and_empty (test_db.DatabaseTests.test_integrity_and_empty) ... ok
+test_invalid_class (test_db.DatabaseTests.test_invalid_class) ... ok
+test_missing_features (test_db.DatabaseTests.test_missing_features) ... ok
+test_nna_valid (test_db.DatabaseTests.test_nna_valid) ... ok
+test_nna_wrong_target (test_db.DatabaseTests.test_nna_wrong_target) ... ok
+test_report_success_requires_content (test_db.DatabaseTests.test_report_success_requires_content) ... ok
+test_transaction_rollback (test_db.DatabaseTests.test_transaction_rollback) ... ok
+test_wrong_dataset (test_db.DatabaseTests.test_wrong_dataset) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.053s
+
+OK
