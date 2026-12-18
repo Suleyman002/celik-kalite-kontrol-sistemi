@@ -1,0 +1,13 @@
+127.0.0.1 - - [17/Dec/2026 18:31:23] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:31:24] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:31:24] "GET /?mode=demo HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:31:24] "GET /?mode=demo&page=data HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:31:24] "GET /?mode=demo&page=models HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:31:24] "GET /?mode=demo&page=predictions HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:31:24] "GET /?mode=demo&page=reports HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:31:24] "GET /?mode=demo&page=architecture HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:31:25] "GET /?mode=demo&page=predictions&status=review&threshold=60 HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:31:25] "GET /?page=predictions&mode=demo&dataset=1&run=1&status=review&threshold=60&prediction=33 HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:31:25] "GET /?mode=demo HTTP/1.1" 200 -
+Mobile width: 393 393
+PASS: HTTP responses rendered in Chromium with inline server CSS; 9 screenshots. Direct browser navigation restricted by environment; HTTP navigation and CSV separately tested in unittest.

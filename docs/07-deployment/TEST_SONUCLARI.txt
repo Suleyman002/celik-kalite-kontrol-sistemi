@@ -1,0 +1,77 @@
+test_bad_json_schema (test_backend.BackendTests.test_bad_json_schema) ... ok
+test_demo_blocked (test_backend.BackendTests.test_demo_blocked) ... ok
+test_http_contract (test_backend.BackendTests.test_http_contract) ... ok
+test_http_post_and_csrf (test_backend.BackendTests.test_http_post_and_csrf) ... 127.0.0.1 - - [17/Dec/2026 18:53:10] "GET /?page=predictions&run=1&prediction=1 HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:53:10] "POST /action HTTP/1.1" 403 -
+127.0.0.1 - - [17/Dec/2026 18:53:10] "POST /action HTTP/1.1" 403 -
+127.0.0.1 - - [17/Dec/2026 18:53:10] "POST /action HTTP/1.1" 303 -
+127.0.0.1 - - [17/Dec/2026 18:53:10] "GET /?page=reports&mode=real&dataset=1&run=1&prediction=1 HTTP/1.1" 200 -
+ok
+test_migration_twice (test_backend.BackendTests.test_migration_twice) ... ok
+test_missing_model_and_wrong_record (test_backend.BackendTests.test_missing_model_and_wrong_record) ... ok
+test_model_replay_and_hash (test_backend.BackendTests.test_model_replay_and_hash) ... ok
+test_network_error (test_backend.BackendTests.test_network_error) ... ok
+test_success_audit_immutable_score (test_backend.BackendTests.test_success_audit_immutable_score) ... ok
+test_unconfigured (test_backend.BackendTests.test_unconfigured) ... ok
+test_complete_flow (test_db.DatabaseTests.test_complete_flow) ... ok
+test_confidence_range (test_db.DatabaseTests.test_confidence_range) ... ok
+test_csv_onehot (test_db.DatabaseTests.test_csv_onehot) ... ok
+test_duplicate_import (test_db.DatabaseTests.test_duplicate_import) ... ok
+test_infinity (test_db.DatabaseTests.test_infinity) ... ok
+test_integrity_and_empty (test_db.DatabaseTests.test_integrity_and_empty) ... ok
+test_invalid_class (test_db.DatabaseTests.test_invalid_class) ... ok
+test_missing_features (test_db.DatabaseTests.test_missing_features) ... ok
+test_nna_valid (test_db.DatabaseTests.test_nna_valid) ... ok
+test_nna_wrong_target (test_db.DatabaseTests.test_nna_wrong_target) ... ok
+test_report_success_requires_content (test_db.DatabaseTests.test_report_success_requires_content) ... ok
+test_transaction_rollback (test_db.DatabaseTests.test_transaction_rollback) ... ok
+test_wrong_dataset (test_db.DatabaseTests.test_wrong_dataset) ... ok
+test_get_host_rejected (test_phase6.Phase6Tests.test_get_host_rejected) ... 127.0.0.1 - - [17/Dec/2026 18:53:10] "GET / HTTP/1.1" 403 -
+127.0.0.1 - - [17/Dec/2026 18:53:10] "GET /export HTTP/1.1" 403 -
+127.0.0.1 - - [17/Dec/2026 18:53:10] "GET /style.css HTTP/1.1" 403 -
+127.0.0.1 - - [17/Dec/2026 18:53:10] "GET / HTTP/1.1" 200 -
+ok
+test_provenance_collision (test_phase6.Phase6Tests.test_provenance_collision) ... ok
+test_audit_rejects_forms_and_broken_links (test_release.ReleaseTests.test_audit_rejects_forms_and_broken_links) ... ok
+test_doctor_distinguishes_missing_database (test_release.ReleaseTests.test_doctor_distinguishes_missing_database) ... ok
+test_refuses_non_synthetic_database (test_release.ReleaseTests.test_refuses_non_synthetic_database) ... ok
+test_refuses_overwrite (test_release.ReleaseTests.test_refuses_overwrite) ... ok
+test_static_export_and_relative_links (test_release.ReleaseTests.test_static_export_and_relative_links) ... ok
+test_conflicting_labels (test_train.TrainingTests.test_conflicting_labels) ... ok
+test_duplicate_removed (test_train.TrainingTests.test_duplicate_removed) ... /opt/pyvenv/lib/python3.13/site-packages/pandas/core/internals/blocks.py:800: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f7497e225c0>
+  return type(self)(values, placement=self._mgr_locs, ndim=self.ndim, refs=refs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_end_to_end (test_train.TrainingTests.test_end_to_end) ... LogisticRegression CV Macro-F1=0.5716
+DecisionTree CV Macro-F1=0.3736
+RandomForest CV Macro-F1=0.5079
+ok
+test_404 (test_ui.UITests.test_404) ... 127.0.0.1 - - [17/Dec/2026 18:53:13] "GET /steelai/schema.sql HTTP/1.1" 404 -
+ok
+test_all_pages (test_ui.UITests.test_all_pages) ... 127.0.0.1 - - [17/Dec/2026 18:53:13] "GET /?mode=demo&page=overview&dataset=1&run=1 HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:53:13] "GET /?mode=demo&page=data&dataset=1&run=1 HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:53:13] "GET /?mode=demo&page=models&dataset=1&run=1 HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:53:13] "GET /?mode=demo&page=predictions&dataset=1&run=1 HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:53:13] "GET /?mode=demo&page=reports&dataset=1&run=1 HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:53:13] "GET /?mode=demo&page=architecture&dataset=1&run=1 HTTP/1.1" 200 -
+ok
+test_demo_and_escape (test_ui.UITests.test_demo_and_escape) ... 127.0.0.1 - - [17/Dec/2026 18:53:13] "GET /?mode=demo&page=data&dataset=1&run=1 HTTP/1.1" 200 -
+ok
+test_experiment_isolation (test_ui.UITests.test_experiment_isolation) ... ok
+test_filtered_csv (test_ui.UITests.test_filtered_csv) ... 127.0.0.1 - - [17/Dec/2026 18:53:13] "GET /export?mode=demo&dataset=1&run=1&status=review&threshold=60 HTTP/1.1" 200 -
+ok
+test_invalid_run (test_ui.UITests.test_invalid_run) ... 127.0.0.1 - - [17/Dec/2026 18:53:13] "GET /?mode=demo&page=models&run=999999 HTTP/1.1" 200 -
+ok
+test_readonly (test_ui.UITests.test_readonly) ... ok
+test_real_empty (test_ui.UITests.test_real_empty) ... 127.0.0.1 - - [17/Dec/2026 18:53:13] "GET / HTTP/1.1" 200 -
+ok
+test_report_escape (test_ui.UITests.test_report_escape) ... 127.0.0.1 - - [17/Dec/2026 18:53:13] "GET /?mode=demo&page=reports&dataset=1&run=1&prediction=1 HTTP/1.1" 200 -
+ok
+test_security_headers (test_ui.UITests.test_security_headers) ... 127.0.0.1 - - [17/Dec/2026 18:53:13] "GET / HTTP/1.1" 200 -
+ok
+test_wrong_filter (test_ui.UITests.test_wrong_filter) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 4.039s
+
+OK

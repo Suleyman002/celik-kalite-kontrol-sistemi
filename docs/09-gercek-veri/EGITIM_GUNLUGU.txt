@@ -1,0 +1,90 @@
+LogisticRegression CV Macro-F1=0.7220
+DecisionTree CV Macro-F1=0.7309
+RandomForest CV Macro-F1=0.7989
+{
+  "data_kind": "UCI-shaped input; provenance supplied by operator",
+  "dataset_id": 1,
+  "sha256": "08994f5b0185a8e6cc22afe9910fd36834990fb1ca30852ed79012a832fbff55",
+  "seed": 42,
+  "cv_folds": 5,
+  "selection_metric": "training cross-validation macro-F1",
+  "selected_model": "RandomForest",
+  "baseline_holdout": {
+    "accuracy": 0.34704370179948585,
+    "precision_macro": 0.04957767168564083,
+    "recall_macro": 0.14285714285714285,
+    "f1_macro": 0.07360959651035988
+  },
+  "models": [
+    {
+      "algorithm": "LogisticRegression",
+      "cv_macro_f1": 0.7220469697255867,
+      "cv_std": 0.02354633476910871,
+      "parameters": {
+        "model__C": 1,
+        "model__class_weight": null
+      },
+      "training_seconds": 1.346,
+      "accuracy": 0.7275064267352185,
+      "precision_macro": 0.7612622504383219,
+      "recall_macro": 0.7305280431533564,
+      "f1_macro": 0.7417891382899583,
+      "log_loss": 0.8087427967657046,
+      "selected": false,
+      "low_confidence_count": 145,
+      "model_file": "LogisticRegression.joblib",
+      "model_run_id": 1
+    },
+    {
+      "algorithm": "DecisionTree",
+      "cv_macro_f1": 0.7309037519333993,
+      "cv_std": 0.019809194683135495,
+      "parameters": {
+        "model__class_weight": null,
+        "model__max_depth": 10,
+        "model__min_samples_leaf": 1
+      },
+      "training_seconds": 1.677,
+      "accuracy": 0.7377892030848329,
+      "precision_macro": 0.7575068417715134,
+      "recall_macro": 0.7300550118219291,
+      "f1_macro": 0.7402183348090483,
+      "log_loss": 4.273231883703819,
+      "selected": false,
+      "low_confidence_count": 40,
+      "model_file": "DecisionTree.joblib",
+      "model_run_id": 2
+    },
+    {
+      "algorithm": "RandomForest",
+      "cv_macro_f1": 0.7988582932319666,
+      "cv_std": 0.017511451890187473,
+      "parameters": {
+        "model__class_weight": null,
+        "model__max_depth": 12,
+        "model__max_features": 0.7,
+        "model__min_samples_leaf": 1
+      },
+      "training_seconds": 78.929,
+      "accuracy": 0.8020565552699229,
+      "precision_macro": 0.8343879110241994,
+      "recall_macro": 0.7934718529173416,
+      "f1_macro": 0.8117069990189638,
+      "log_loss": 0.6394173551429273,
+      "selected": true,
+      "low_confidence_count": 118,
+      "model_file": "RandomForest.joblib",
+      "model_run_id": 3
+    }
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "sklearn": "1.8.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "review_threshold": 0.6,
+  "accuracy_target": 0.8,
+  "target_met": true
+}
+Çıktılar: artifacts/run_uci_20261217
