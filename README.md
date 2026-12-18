@@ -44,7 +44,7 @@ Random Forest, eğitim çapraz doğrulamasında en yüksek Macro-F1 değerini el
 
 ## LLM entegrasyonu
 
-Qwen 2.5 3B modeli Ollama üzerinden yerel olarak çalıştırılmıştır. Türkçe kalite kontrol raporu üretimi başarıyla test edilmiştir.
+Qwen 2.5 3B modeli Ollama üzerinden yerel olarak çalıştırılmıştır. Üç yerel rapor denemesinden biri zaman aşımına uğramış, ikisi geçerli yanıt vermiştir. Son yanıt Türkçe ağırlıklıdır; alan uzmanı içerik doğrulaması yapılmamıştır.
 
 LLM, istatistiksel modelin tahminini değiştirmez. Olası nedenler ve inceleme önerileri sunar. Düşük güvenli tahminler uzman incelemesi gerektirir.
 
@@ -71,9 +71,11 @@ LLM, istatistiksel modelin tahminini değiştirmez. Olası nedenler ve inceleme 
 8. [Teknik proje raporu](docs/08-rapor/SteelAI_Teknik_Proje_Raporu.pdf)
 9. [Gerçek UCI deney sonuçları](docs/09-gercek-veri/README.md)
 
-Önceki faz belgeleri tarihsel geliştirme kayıtlarıdır. Gerçek veri sonuçları ve en güncel proje durumu için bu README ve Faz 09 deney sonuçları esas alınmalıdır.
+Önceki faz belgeleri tarihsel geliştirme kayıtlarıdır. Gerçek veri sonuçları ve en güncel proje durumu için bu README ve Faz 09 deney sonuçları ile [güncel teslim kanıtları](docs/10-teslim-kanitlari/README.md) esas alınmalıdır.
 
 ## Yerel çalıştırma
+
+Teslim ZIP’ini bütünüyle ayıklayın. Hazır gerçek model ve veri tabanını kullanmak için bağımlılıkları yükledikten sonra doğrudan `python -m steelai.ui` çalıştırmak yeterlidir. Aşağıdaki indirme ve eğitim adımları yeni deney üretmek istendiğinde kullanılır; mevcut kanıtların yedeğini alın.
 
 Python 3.12 veya 3.13 ile proje klasöründe:
 
@@ -91,7 +93,7 @@ LLM rapor üretimi için Ollama kurulumu ve Qwen 2.5 3B modelinin yerel yapılan
 
 ## Sınırlılıklar
 
-Sistem akademik bir prototiptir. Gerçek üretim ortamında doğrulanmamıştır. Model güven skorları kesin teşhis olarak yorumlanmamalıdır. Ham veri, eğitimli model dosyaları ve gerçek çalışma veri tabanı GitHub dışında tutulmaktadır.
+Sistem akademik bir prototiptir. Gerçek üretim ortamında doğrulanmamıştır. Model güven skorları kesin teşhis olarak yorumlanmamalıdır. Ham veri, eğitimli model dosyaları ve gerçek çalışma veri tabanı GitHub dışında tutulmaktadır; güncel teslim ZIP’ine yerel çalıştırma için dahildir.
 
 ## Veri kaynağı
 

@@ -1,0 +1,40 @@
+{
+  "original_zip_files": 124,
+  "original_zip_crc": "PASS",
+  "sqlite_integrity": "ok",
+  "foreign_key_violations": 0,
+  "row_counts": {
+    "steel_records": 1941,
+    "model_runs": 3,
+    "predictions": 1167,
+    "quality_reports": 3,
+    "report_audit": 3
+  },
+  "raw_sha256": "08994f5b0185a8e6cc22afe9910fd36834990fb1ca30852ed79012a832fbff55",
+  "model_hashes": [
+    {
+      "algorithm": "LogisticRegression",
+      "path": "artifacts/run_uci_20261217/LogisticRegression.joblib",
+      "sha256": "569c0131637b1fb6db33ae9bc3e9496a8b9720a5f0bde304772ff37740e11038",
+      "matches_db": true
+    },
+    {
+      "algorithm": "DecisionTree",
+      "path": "artifacts/run_uci_20261217/DecisionTree.joblib",
+      "sha256": "519f5d1f8aa3059bae78c6781fbebe472bb465a2d498f0a099434b92a6d869ec",
+      "matches_db": true
+    },
+    {
+      "algorithm": "RandomForest",
+      "path": "artifacts/run_uci_20261217/RandomForest.joblib",
+      "sha256": "3121ffbec0caae35ccb001ef84bfff1cba404e75550f1bcaebb1ed28b86027c4",
+      "matches_db": true
+    }
+  ],
+  "rerun_tests": {
+    "tests": 44,
+    "result": "OK",
+    "seconds": 7.91
+  },
+  "note": "No new Ollama call performed. Prior report records preserved."
+}

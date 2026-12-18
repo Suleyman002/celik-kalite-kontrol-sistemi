@@ -1,8 +1,5 @@
 # Veri dosyaları
 
-`steelai.sqlite3` bu fazda oluşturulmuş boş şemadır (7 referans sınıf dışında veri yoktur). GitHub için tekrar oluşturulabilir; `.gitignore` çalışma veritabanını dışlar. UCI ham veri seti resmi sayfasından indirilir: https://archive.ics.uci.edu/dataset/198/steel+plates+faults. ZIP içindeki `Faults.NNA` dosyasını `data/raw/` dizinine çıkarın. Proje kökünde `py -m steelai.import_data data/raw/Faults.NNA` çalıştırın. Gerçek veri bu pakette yer almıyor. Testler geçici dizinlerde sentetik veri kullanır.
+Güncel teslim ZIP'inde öğrencinin sağladığı UCI ham dosyaları (`raw/Faults.NNA`, `raw/Faults27x7_var`) ve eğitilmiş gerçek deneyin `steelai.sqlite3` veri tabanı bulunur. Gerçek veri: 1.941 kayıt, 27 giriş özelliği, 7 sınıf. Kaynak ve lisans: https://archive.ics.uci.edu/dataset/198/steel+plates+faults (CC BY 4.0). SHA-256 ve ayrıntılar artifacts/run_uci_20261217/data_audit.json içinde yer alır.
 
-Faz 3: `CALISTIR_FAZ03.bat` veya `python -m steelai.fetch_data` ile otomatik indirme denenebilir. `python -m steelai.train data/raw/Faults.NNA` veriyi aktarır ve eğitim sonuçlarını kaydeder. Gerçek veri dosyası bu sürümde bulunmuyor.
-
-## Faz 4 demo
-`demo_synthetic.sqlite3` yalnızca sentetik test deneyi içerir. Gerçek UCI verisi veya gerçek üretim sonucu değildir. `steelai.sqlite3` gerçek mod için ayrı tutulur. Demo dosyası UI önizlemesi için paylaşılabilir; gerçek veritabanı GitHub dışında tutulmalıdır.
+`demo_synthetic.sqlite3` ayrı sentetik demo veri tabanıdır, gerçek UCI sonucu değildir. Gerçek veri, model dosyaları ve çalışma DB'si GitHub kaynağında yer almaz; teslim ZIP'inde yerel yeniden çalıştırma için korunur. Testler geçici dizinlerde sentetik veri kullanır.
